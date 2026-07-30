@@ -9,6 +9,8 @@
 
 # 通用专家视频剪辑系统产品规格
 
+> 本文描述完整目标产品，不是当前代码能力，也不被首条 demo 纵向切片缩减。当前实现见 [当前架构](../architecture/ARCHITECTURE.md)，目标组件与责任见 [目标产品架构](../design/TARGET_PRODUCT_ARCHITECTURE.md)，代表性切片只负责验证其中一条链路。
+
 ## 1. 文档职责
 
 本文是产品行为的最高层说明，负责定义系统要解决什么问题、用户何时参与、谁拥有哪类决定权以及哪些能力不属于本产品。
@@ -16,7 +18,7 @@
 本文不定义 JSON 字段、数据库表、模型提示词或 DaVinci 操作参数：
 
 - 完整流程和状态见 [工作流、状态机与用户参与](WORKFLOWS_AND_STATES.md)；
-- 组件责任见 [系统架构与职责边界](../architecture/ARCHITECTURE.md)；
+- 组件责任见 [目标产品架构与职责边界](../design/TARGET_PRODUCT_ARCHITECTURE.md)；
 - 所有运行字段只在 [剪辑流程与数据合同](../contracts/PIPELINE_CONTRACTS.md) 和 [用户反馈、版本与影响范围合同](../contracts/FEEDBACK_VERSION_CONTRACT.md) 中定义；
 - 字段准入、精简、条件省略和去重规则见 [视频剪辑产品最小字段设计原则](../contracts/FIELD_DESIGN_PRINCIPLES.md)；
 - 技术硬门、专业风险审片与用户验收边界见 [验证与证据合同](../quality/QA_EVIDENCE_CONTRACT.md)；

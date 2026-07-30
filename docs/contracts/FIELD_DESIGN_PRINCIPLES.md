@@ -9,6 +9,8 @@
 
 # 视频剪辑产品最小字段设计原则
 
+> 本文约束完整目标合同如何保持最小充分，不表示所有目标字段都应在第一版实现。
+
 ## 1. 文档职责
 
 本文规定整个视频剪辑产品的数据字段应怎样保持最小、清楚和可维护。它约束网页接口、服务接口、持久化对象、正式产物、模型任务输入输出、编译计划、执行记录、审核反馈、验证报告和交付记录，不属于任何具体 Skill 的业务说明。
@@ -19,7 +21,7 @@
 - [用户反馈、版本与影响范围合同](FEEDBACK_VERSION_CONTRACT.md)
 - [验证与证据合同](../quality/QA_EVIDENCE_CONTRACT.md)
 
-组件职责和产品行为分别以 [系统架构与职责边界](../architecture/ARCHITECTURE.md) 和 [产品规格](../product/PRODUCT_SPEC.md) 为准。
+组件职责和产品行为分别以 [目标产品架构与职责边界](../design/TARGET_PRODUCT_ARCHITECTURE.md) 和 [产品规格](../product/PRODUCT_SPEC.md) 为准。当前代码结构另见 [当前架构](../architecture/ARCHITECTURE.md)。
 
 如果现有合同不符合本文原则，应提出合同精简变更，并同步修改 Schema、测试和迁移方案；不得由实现代码或模型私自忽略合同字段。
 

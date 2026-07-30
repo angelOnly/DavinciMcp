@@ -9,6 +9,8 @@
 
 # 工作流、状态机与用户参与
 
+> 本文保留完整目标产品从输入到交付后继续修改的流程。它不是当前 MCP 适配器已经实现的链路；当前实现见 [当前架构](../architecture/ARCHITECTURE.md)，首条 demo 只在 [纵向切片设计](../design/DEMO_VERTICAL_SLICE.md) 中验证其中一部分。
+
 ## 1. 文档职责
 
 本文定义：
