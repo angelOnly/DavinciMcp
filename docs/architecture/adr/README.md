@@ -2,7 +2,7 @@
 
 本页只负责导航，不替代 ADR 正文。`已接受` 表示决定仍约束目标设计和后续实施，不表示当前代码已经实现；当前事实仍以 [ARCHITECTURE.md](../ARCHITECTURE.md) 为准。反转决定时新增替代 ADR，并在此更新替代关系，不把原 ADR 无痕改成相反含义。
 
-当前索引中，以下 12 项决定均为已接受，尚无 ADR 被替代。
+当前索引中，以下 13 项决定均为已接受，尚无 ADR 被替代。
 
 | ADR | 主题 | 当前有效性 | 替代关系 |
 | --- | --- | --- | --- |
@@ -18,3 +18,4 @@
 | [ADR-0010](ADR-0010-read-only-evidence-access.md) | 通过只读接口向专业判断提供媒体证据 | 已接受 | 无 |
 | [ADR-0011](ADR-0011-technical-gates-professional-review-user-acceptance.md) | 技术硬门、专业风险审片与用户接受分离 | 已接受 | 无 |
 | [ADR-0012](ADR-0012-artifact-runtime-validation-separation.md) | 正式产物与运行、验证、阻断和用户决定分离 | 已接受 | 无 |
+| [ADR-0013](ADR-0013-demand-activated-professional-domains.md) | 专业责任域按待解决决定激活，不采用固定全量管线 | 已接受 | 无 |
