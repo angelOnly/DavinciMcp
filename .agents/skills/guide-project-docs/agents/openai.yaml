@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目文档按需指南"
+  short_description: "按需选择文档指南，并在重写时保护既有产品与架构知识"
+  default_prompt: "使用 $guide-project-docs 按当前问题选择必要指南，并在重写既有文档时保持语义完整。"
